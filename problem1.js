@@ -1,10 +1,10 @@
 function matchWinner(teamAGoals, teamBGoals) {
 //  Invalid Check
-  if(typeof teamAGoals !== "number" || typeof teamBGoals !== "number"){
+  if (typeof teamAGoals !== "number" || typeof teamBGoals !== "number"){
     return "Invalid"
   }
 /* Condition is starting here */ 
-  else if(teamAGoals > teamBGoals ){
+  else if (teamAGoals > teamBGoals ){
     return "Team A Won";
   }
 
@@ -16,11 +16,11 @@ function matchWinner(teamAGoals, teamBGoals) {
     return "Draw";
   }
   
-  else{
+  else {
     return "Invalid"
   }
   
 }
 
-let result = matchWinner(null,2)
+let result = matchWinner(2,2)
 console.log(result)
